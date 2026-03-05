@@ -1,0 +1,61 @@
+/* ============================
+   Global Reset & Design Tokens
+   ============================ */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-primary: #07000f;
+  --bg-secondary: #0d0018;
+  --bg-card: rgba(255, 255, 255, 0.06);
+  --bg-card-hover: rgba(255, 255, 255, 0.1);
+  --border-glass: rgba(255, 255, 255, 0.12);
+  --border-subtle: rgba(255, 255, 255, 0.06);
+
+  --purple-deep: #1a0030;
+  --purple-mid: #6b21a8;
+  --purple-bright: #a855f7;
+  --purple-light: #c084fc;
+  --purple-glow: rgba(139, 92, 246, 0.4);
+
+  --gradient-accent: linear-gradient(135deg, #a855f7, #f97316, #ec4899);
+  --gradient-purple: linear-gradient(135deg, #6b21a8, #a855f7);
+  --gradient-warm: linear-gradient(135deg, #f97316, #ec4899);
+
+  --text-primary: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.7);
+  --text-muted: rgba(255, 255, 255, 0.45);
+
+  --send-bg: linear-gradient(135deg, #f97316, #ec4899);
+  --nav-height: 72px;
+  --font-main: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-main);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: var(--font-main);
+}
